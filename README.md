@@ -6,6 +6,10 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 
 - [Cambiar la configuración de Netplan](Cambiar-Netplan-en-Linux-Server.md) — configurar y probar la red con Netplan.
 
+## GitHub
+
+- [Crear un repositorio en GitHub](Subir-cambios-a-GitHub.md) — crear el repositorio y subir los archivos con un token.
+
 ## Instalación de Kitty y configuración
 
 - [Guía de Kitty y configuración de la terminal](Linux/kitty/README.md) — instalar los archivos de configuración de Kitty y elegir un tema.
