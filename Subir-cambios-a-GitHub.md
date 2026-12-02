@@ -72,3 +72,44 @@ Una vez configurado el seguimiento de la rama, los siguientes envíos se realiza
 ```bash
 git push
 ```
+
+## 6. Comandos comunes
+
+### Consultar el estado y el historial
+
+```bash
+git status
+git log --oneline
+git show <id-del-commit>
+git diff
+```
+
+- `git status` muestra los archivos modificados y preparados.
+- `git log --oneline` muestra el historial de commits de forma resumida. Copia de ahí el identificador que necesites.
+- `git show <id-del-commit>` muestra los detalles de un commit.
+- `git diff` muestra los cambios que todavía no se han añadido al próximo commit.
+
+### Preparar y guardar cambios
+
+```bash
+git add .
+git commit -m "<mensaje-del-commit>"
+git pull
+git push
+```
+
+### Deshacer commits locales con `git reset`
+
+`git reset` mueve la rama a un commit anterior. Reemplaza `<cantidad>` por el número de commits que quieres deshacer.
+
+```bash
+git reset --soft HEAD~<cantidad>
+git reset --mixed HEAD~<cantidad>
+git reset --hard HEAD~<cantidad>
+```
+
+- `--soft` deshace los commits y conserva sus cambios preparados para el siguiente commit.
+- `--mixed` deshace los commits y conserva los cambios en los archivos, pero los quita del área de preparación. Es la opción predeterminada.
+- `--hard` deshace los commits y descarta también los cambios correspondientes de los archivos. **Puede borrar trabajo de forma irreversible; úsalo solo si estás seguro de que no necesitas esos cambios.**
+
+Usa `git reset` para commits que todavía no se han subido. Si el commit ya se compartió en GitHub, utiliza `git revert <id-del-commit>`: crea un commit nuevo que revierte los cambios sin borrar el historial compartido.
