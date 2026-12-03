@@ -14,8 +14,10 @@ Debes tener Zsh instalado. Para que el prompt de Powerlevel10k se vea correctame
 Desde la carpeta del proyecto, ejecuta:
 
 ```bash
-./Linux/copiaArchivos.sh
+./config-kitty/copiaArchivos.sh
 ```
+
+Consulta también la [explicación del script](../README.md).
 
 Después, abre una nueva terminal Zsh para cargar los cambios. Si ya tenías alias con esos nombres, revisa `~/.zshrc` para evitar definiciones duplicadas.
 
