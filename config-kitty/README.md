@@ -99,4 +99,4 @@ Informa que terminó. Hay que abrir una terminal nueva de Zsh para que lea los c
 - Copia y puede reemplazar `~/.p10k.zsh`.
 - Añade un bloque a `~/.zshrc` si todavía no encuentra el marcador.
 
-El script solo copia archivos del proyecto y modifica la configuración del usuario actual; no instala Kitty ni Zsh. Para la guía de LAMP, consulta [`instalar-lamp.sh`](../instalar-lamp.sh) y su [explicación](../docs/instalar-lamp.md).
+El script solo copia archivos del proyecto y modifica la configuración del usuario actual; no instala Kitty ni Zsh. Para la guía de LAMP, consulta [`scripts/instalar-lamp.sh`](../scripts/instalar-lamp.sh) y su [explicación](../docs/instalar-lamp.md).

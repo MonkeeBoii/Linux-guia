@@ -1,6 +1,6 @@
 # Explicación del script para instalar LAMP
 
-Este documento explica [`instalar-lamp.sh`](../instalar-lamp.sh). El script instala y pone en marcha Apache, MySQL y PHP en Ubuntu Server. El propio script enlaza a esta explicación en su comentario inicial.
+Este documento explica [`scripts/instalar-lamp.sh`](../scripts/instalar-lamp.sh). El script instala y pone en marcha Apache, MySQL y PHP en Ubuntu Server.
 
 ## ¿Qué significa LAMP?
 
@@ -36,7 +36,7 @@ Activa opciones para detectar errores antes:
 
 ```bash
 # Instala Apache, MySQL y PHP en Ubuntu Server.
-# Ejecuta: chmod +x instalar-lamp.sh && ./instalar-lamp.sh
+# Ejecuta: chmod +x scripts/instalar-lamp.sh && ./scripts/instalar-lamp.sh
 ```
 
 Las líneas que empiezan por `#` (salvo la primera, que es especial) son comentarios: Bash no las ejecuta. La segunda muestra cómo dar permiso de ejecución con `chmod +x` y luego iniciar el script.

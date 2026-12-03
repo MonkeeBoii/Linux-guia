@@ -5,8 +5,10 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 ## Linux Server
 
 - [Cambiar la configuración de Netplan](docs/Cambiar-Netplan-en-Linux-Server.md) — configurar y probar la red con Netplan.
-- [Instalar LAMP en Ubuntu Server](instalar-lamp.sh) — instalar y activar Apache, MySQL y PHP.
-- [Explicación del instalador LAMP](docs/instalar-lamp.md) — entender cada parte del script.
+### Instalar LAMP en Ubuntu Server
+
+- Script: [scripts/instalar-lamp.sh](scripts/instalar-lamp.sh) — instala y activa Apache, MySQL y PHP.
+  - Documentación: [explicación del instalador](docs/instalar-lamp.md).
 
 ## Linux
 
@@ -20,5 +22,7 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 
 - [Guía de Kitty y configuración de la terminal](config-kitty/kitty/README.md) — instalar los archivos de configuración de Kitty y elegir un tema.
 - [Configuración de Zsh](config-kitty/zsh-config/README.md) — conocer los archivos de configuración de Zsh y cómo se usan.
-- [Script para copiar la configuración](config-kitty/copiaArchivos.sh) — automatiza la copia de los archivos de Kitty y Zsh.
-- [Explicación del script de configuración](config-kitty/README.md) — requisitos, funcionamiento y cambios que realiza.
+### Copiar la configuración de Kitty y Zsh
+
+- Script: [config-kitty/copiaArchivos.sh](config-kitty/copiaArchivos.sh) — copia la configuración de Kitty y Zsh al usuario actual.
+  - Documentación: [explicación del script](config-kitty/README.md).

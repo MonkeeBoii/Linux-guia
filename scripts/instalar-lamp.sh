@@ -2,8 +2,7 @@
 set -Eeuo pipefail
 
 # Instala Apache, MySQL y PHP en Ubuntu Server.
-# Ejecuta: chmod +x instalar-lamp.sh && ./instalar-lamp.sh
-# Documentación: [docs/instalar-lamp.md](docs/instalar-lamp.md)
+# Ejecuta: chmod +x scripts/instalar-lamp.sh && ./scripts/instalar-lamp.sh
 
 if [[ "${EUID}" -eq 0 ]]; then
   SUDO=()

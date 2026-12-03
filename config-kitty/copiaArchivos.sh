@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Documentación: [README.md](README.md) (en esta carpeta)
 set -euo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
