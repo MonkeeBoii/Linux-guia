@@ -16,6 +16,6 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 
 ## Instalación de Kitty y configuración
 
-- [Guía de Kitty y configuración de la terminal](Linux-guia/kitty/README.md) — instalar los archivos de configuración de Kitty y elegir un tema.
-- [Configuración de Zsh](Linux-guia/zsh-config/README.md) — conocer los archivos de configuración de Zsh y cómo se usan.
-- [Script para copiar la configuración](Linux-guia/copiaArchivos.sh) — automatiza la copia de los archivos de Kitty y Zsh.
+- [Guía de Kitty y configuración de la terminal](config-kitty/kitty/README.md) — instalar los archivos de configuración de Kitty y elegir un tema.
+- [Configuración de Zsh](config-kitty/zsh-config/README.md) — conocer los archivos de configuración de Zsh y cómo se usan.
+- [Script para copiar la configuración](config-kitty/copiaArchivos.sh) — automatiza la copia de los archivos de Kitty y Zsh.
