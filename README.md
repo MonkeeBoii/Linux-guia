@@ -2,13 +2,11 @@
 Aquí iré subiendo guías para recordar y guardar documentación sobre tareas o
 configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento:
 
-## Linux Server
+## Servicios de Linux
 
 - [Cambiar la configuración de Netplan](docs/Cambiar-Netplan-en-Linux-Server.md) — configurar y probar la red con Netplan.
-### Instalar LAMP en Ubuntu Server
-
-- Script: [scripts/instalar-lamp.sh](scripts/instalar-lamp.sh) — instala y activa Apache, MySQL y PHP.
-  - Documentación: [explicación del instalador](docs/instalar-lamp.md).
+- [Guia de aprendizaje de Docker](docs/Guia-de-aprendizaje-de-Docker.md) — guía para aprender a usar Docker y sus comandos. Con ejemplos de uso y configuración de contenedores.
+- Instalación de LAMP en Linux mediante script: [scripts/instalar-lamp.sh](scripts/instalar-lamp.sh) — instala y activa Apache, MySQL y PHP. **Documentación:** [explicación del instalador](docs/instalar-lamp.md).
 
 ## Linux
 
@@ -22,7 +20,5 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 
 - [Guía de Kitty y configuración de la terminal](config-kitty/kitty/README.md) — instalar los archivos de configuración de Kitty y elegir un tema.
 - [Configuración de Zsh](config-kitty/zsh-config/README.md) — conocer los archivos de configuración de Zsh y cómo se usan.
-### Copiar la configuración de Kitty y Zsh
 
-- Script: [config-kitty/copiaArchivos.sh](config-kitty/copiaArchivos.sh) — copia la configuración de Kitty y Zsh al usuario actual.
-  - Documentación: [explicación del script](config-kitty/README.md).
+- Copiar la configuración de Kitty y Zsh mediante script: [config-kitty/copiaArchivos.sh](config-kitty/copiaArchivos.sh) — copia la configuración de Kitty y Zsh al usuario actual. **Documentación:** [explicación del script](config-kitty/README.md).
