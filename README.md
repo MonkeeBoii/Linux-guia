@@ -12,6 +12,11 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 
 - [Crear un Live USB con `dd`](docs/Crear-Live-USB-con-dd.md) — escribir una imagen ISO en una memoria USB desde la terminal.
 
+## Programación
+
+- [Guía para aprender Rust](docs/guia-de-rust.md) — ruta práctica desde la instalación y los fundamentos hasta un proyecto de terminal.
+- [Guía para aprender Bash](docs/guia-de-bash.md) — fundamentos de la terminal y scripting con ejercicios y un proyecto final.
+
 ## GitHub
 
 - [Crear un repositorio en GitHub](docs/Subir-cambios-a-GitHub.md) — crear el repositorio y subir los archivos con un token.
