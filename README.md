@@ -10,6 +10,7 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 
 ## Linux
 
+- [Guía inicial de Linux](docs/guia-inicial-linux.md) — conceptos básicos, entornos gráficos, distribuciones, comandos y utilidades para empezar.
 - [Crear un Live USB con `dd`](docs/Crear-Live-USB-con-dd.md) — escribir una imagen ISO en una memoria USB desde la terminal.
 
 ## Programación
