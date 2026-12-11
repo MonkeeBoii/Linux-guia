@@ -18,6 +18,10 @@ configuraciones útiles y frecuentes. Selecciona un tema para abrir un documento
 - [Guía para aprender Rust](docs/guia-de-rust.md) — ruta práctica desde la instalación y los fundamentos hasta un proyecto de terminal.
 - [Guía para aprender Bash](docs/guia-de-bash.md) — fundamentos de la terminal y scripting con ejercicios y un proyecto final.
 
+## Bases de datos
+
+- [Guía de SQL para principiantes e intermedios](docs/guia-sql-principiantes-intermedios.md) — consultas, tablas relacionadas, agrupaciones, subconsultas y transacciones.
+
 ## GitHub
 
 - [Crear un repositorio en GitHub](docs/Subir-cambios-a-GitHub.md) — crear el repositorio y subir los archivos con un token.
