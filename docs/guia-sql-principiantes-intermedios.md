@@ -1,9 +1,14 @@
-# Guía informativa de SQL: conceptos básicos e intermedios
+# Guía informativa de SQL para bases de datos relacionales
 
-Esta guía presenta las principales áreas de SQL y las explica con ejemplos.
-Sirve como referencia para entender qué permite hacer SQL y cómo se organizan
-sus conceptos. SQL y sus extensiones son muy amplios; este documento cubre los
-temas centrales y señala dónde varía cada sistema gestor.
+Esta guía está enfocada en **bases de datos relacionales**: sistemas que
+organizan la información en tablas y relacionan sus filas mediante claves.
+Presenta las principales áreas de SQL con ejemplos y sirve como referencia
+para entender sus conceptos. No pretende cubrir en profundidad bases de datos
+no relacionales (NoSQL), aunque algunos de esos sistemas también ofrecen
+lenguajes de consulta parecidos a SQL.
+
+SQL y sus extensiones son muy amplios; este documento cubre los temas centrales
+y señala dónde varía cada sistema gestor.
 
 La guía usa SQL común a varios sistemas de bases de datos. Algunos detalles
 cambian entre PostgreSQL, MySQL/MariaDB, SQLite y SQL Server; cuando una
